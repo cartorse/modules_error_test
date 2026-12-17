@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<module>
+  <name>modules_error_test</name>
+  <displayName><![CDATA[Modules Error Test]]></displayName>
+  <version><![CDATA[1.0.0]]></version>
+  <description><![CDATA[Módulo de prueba: al pulsar Configurar lanza una excepción para mostrar la pantalla de error de PrestaShop.]]></description>
+  <author><![CDATA[cartorse]]></author>
+  <tab><![CDATA[administration]]></tab>
+  <is_configurable>1</is_configurable>
+  <need_instance>0</need_instance>
+</module>
